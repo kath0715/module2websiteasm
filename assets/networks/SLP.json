@@ -1,0 +1,2632 @@
+﻿{
+	"network": {
+		"items": [
+			{
+				"id": 1,
+				"label": "何金娣",
+				"description": "<b>何金娣</b><br>Node type: interviewee<br>Linked selected terms: 4<br>Total selected-term mentions: 5",
+				"x": -0.2001,
+				"y": 0.9880,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 5.0000,
+					"Mentions": 5.0000
+				},
+				"scores": {
+					"Node type": 0.0000,
+					"Sharedness": null
+				}
+			},
+			{
+				"id": 2,
+				"label": "李先生",
+				"description": "<b>李先生</b><br>Node type: interviewee<br>Linked selected terms: 25<br>Total selected-term mentions: 34",
+				"x": 0.4026,
+				"y": 0.1626,
+				"cluster": 2,
+				"weights": {
+					"Links": 19.0000,
+					"Total link strength": 27.0000,
+					"Mentions": 34.0000
+				},
+				"scores": {
+					"Node type": 0.0000,
+					"Sharedness": null
+				}
+			},
+			{
+				"id": 3,
+				"label": "鄺太",
+				"description": "<b>鄺太</b><br>Node type: interviewee<br>Linked selected terms: 11<br>Total selected-term mentions: 18",
+				"x": 0.3694,
+				"y": 0.5410,
+				"cluster": 1,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 18.0000,
+					"Mentions": 18.0000
+				},
+				"scores": {
+					"Node type": 0.0000,
+					"Sharedness": null
+				}
+			},
+			{
+				"id": 4,
+				"label": "李老太",
+				"description": "<b>李老太</b><br>Node type: interviewee<br>Linked selected terms: 64<br>Total selected-term mentions: 194",
+				"x": -0.1388,
+				"y": 0.1986,
+				"cluster": 1,
+				"weights": {
+					"Links": 49.0000,
+					"Total link strength": 175.0000,
+					"Mentions": 194.0000
+				},
+				"scores": {
+					"Node type": 0.0000,
+					"Sharedness": null
+				}
+			},
+			{
+				"id": 5,
+				"label": "何福林",
+				"description": "<b>何福林</b><br>Node type: interviewee<br>Linked selected terms: 60<br>Total selected-term mentions: 155",
+				"x": -0.3082,
+				"y": -0.0850,
+				"cluster": 2,
+				"weights": {
+					"Links": 46.0000,
+					"Total link strength": 133.0000,
+					"Mentions": 155.0000
+				},
+				"scores": {
+					"Node type": 0.0000,
+					"Sharedness": null
+				}
+			},
+			{
+				"id": 6,
+				"label": "鄭滿村長",
+				"description": "<b>鄭滿村長</b><br>Node type: interviewee<br>Linked selected terms: 66<br>Total selected-term mentions: 205",
+				"x": -0.5609,
+				"y": 0.2619,
+				"cluster": 1,
+				"weights": {
+					"Links": 49.0000,
+					"Total link strength": 177.0000,
+					"Mentions": 205.0000
+				},
+				"scores": {
+					"Node type": 0.0000,
+					"Sharedness": null
+				}
+			},
+			{
+				"id": 7,
+				"label": "東涌",
+				"description": "<b>東涌</b><br>Type: place<br>Interviewees using term: 5<br>Total mentions: 31",
+				"x": -0.0997,
+				"y": 0.3638,
+				"cluster": 1,
+				"weights": {
+					"Links": 15.0000,
+					"Total link strength": 61.0000,
+					"Mentions": 31.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 5.0000
+				}
+			},
+			{
+				"id": 8,
+				"label": "工作",
+				"description": "<b>工作</b><br>Type: institution<br>Interviewees using term: 5<br>Total mentions: 12",
+				"x": 0.0713,
+				"y": 0.4390,
+				"cluster": 1,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 30.0000,
+					"Mentions": 12.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 5.0000
+				}
+			},
+			{
+				"id": 9,
+				"label": "居住",
+				"description": "<b>居住</b><br>Type: action<br>Interviewees using term: 5<br>Total mentions: 11",
+				"x": -0.1771,
+				"y": 0.3953,
+				"cluster": 1,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 28.0000,
+					"Mentions": 11.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 5.0000
+				}
+			},
+			{
+				"id": 10,
+				"label": "結婚",
+				"description": "<b>結婚</b><br>Type: ritual<br>Interviewees using term: 5<br>Total mentions: 11",
+				"x": 0.1331,
+				"y": 0.3268,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 17.0000,
+					"Mentions": 11.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 5.0000
+				}
+			},
+			{
+				"id": 11,
+				"label": "香港",
+				"description": "<b>香港</b><br>Type: place<br>Interviewees using term: 5<br>Total mentions: 10",
+				"x": 0.0692,
+				"y": 0.3684,
+				"cluster": 1,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 24.0000,
+					"Mentions": 10.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 5.0000
+				}
+			},
+			{
+				"id": 12,
+				"label": "兒子",
+				"description": "<b>兒子</b><br>Type: family<br>Interviewees using term: 4<br>Total mentions: 36",
+				"x": -0.2283,
+				"y": 0.2578,
+				"cluster": 1,
+				"weights": {
+					"Links": 17.0000,
+					"Total link strength": 76.0000,
+					"Mentions": 36.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 4.0000
+				}
+			},
+			{
+				"id": 13,
+				"label": "回來",
+				"description": "<b>回來</b><br>Type: action<br>Interviewees using term: 4<br>Total mentions: 17",
+				"x": 0.0434,
+				"y": 0.1964,
+				"cluster": 1,
+				"weights": {
+					"Links": 13.0000,
+					"Total link strength": 38.0000,
+					"Mentions": 17.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 4.0000
+				}
+			},
+			{
+				"id": 14,
+				"label": "上嶺皮村",
+				"description": "<b>上嶺皮村</b><br>Type: place<br>Interviewees using term: 4<br>Total mentions: 14",
+				"x": -0.5367,
+				"y": 0.4250,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 23.0000,
+					"Mentions": 14.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 4.0000
+				}
+			},
+			{
+				"id": 15,
+				"label": "侯王廟",
+				"description": "<b>侯王廟</b><br>Type: place<br>Interviewees using term: 4<br>Total mentions: 10",
+				"x": -0.0396,
+				"y": -0.0912,
+				"cluster": 2,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 23.0000,
+					"Mentions": 10.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 4.0000
+				}
+			},
+			{
+				"id": 16,
+				"label": "家庭",
+				"description": "<b>家庭</b><br>Type: family<br>Interviewees using term: 4<br>Total mentions: 9",
+				"x": 0.1510,
+				"y": 0.0656,
+				"cluster": 2,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 9.0000,
+					"Mentions": 9.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 4.0000
+				}
+			},
+			{
+				"id": 17,
+				"label": "在家",
+				"description": "<b>在家</b><br>Type: place<br>Interviewees using term: 4<br>Total mentions: 7",
+				"x": 0.1748,
+				"y": -0.0293,
+				"cluster": 1,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 11.0000,
+					"Mentions": 7.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 4.0000
+				}
+			},
+			{
+				"id": 19,
+				"label": "神位",
+				"description": "<b>神位</b><br>Type: ritual<br>Interviewees using term: 3<br>Total mentions: 32",
+				"x": -0.5036,
+				"y": 0.0015,
+				"cluster": 2,
+				"weights": {
+					"Links": 15.0000,
+					"Total link strength": 72.0000,
+					"Mentions": 32.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 20,
+				"label": "女兒",
+				"description": "<b>女兒</b><br>Type: family<br>Interviewees using term: 3<br>Total mentions: 13",
+				"x": -0.3542,
+				"y": 0.3079,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 27.0000,
+					"Mentions": 13.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 21,
+				"label": "家中",
+				"description": "<b>家中</b><br>Type: place<br>Interviewees using term: 3<br>Total mentions: 13",
+				"x": -0.3506,
+				"y": 0.0569,
+				"cluster": 2,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 22.0000,
+					"Mentions": 13.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 22,
+				"label": "祖先",
+				"description": "<b>祖先</b><br>Type: family<br>Interviewees using term: 3<br>Total mentions: 13",
+				"x": -0.4330,
+				"y": 0.0168,
+				"cluster": 2,
+				"weights": {
+					"Links": 12.0000,
+					"Total link strength": 34.0000,
+					"Mentions": 13.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 23,
+				"label": "侯王",
+				"description": "<b>侯王</b><br>Type: ritual<br>Interviewees using term: 3<br>Total mentions: 9",
+				"x": -0.3129,
+				"y": -0.1672,
+				"cluster": 2,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 25.0000,
+					"Mentions": 9.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 24,
+				"label": "出嫁",
+				"description": "<b>出嫁</b><br>Type: ritual<br>Interviewees using term: 3<br>Total mentions: 9",
+				"x": -0.3516,
+				"y": 0.2076,
+				"cluster": 1,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 19.0000,
+					"Mentions": 9.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 25,
+				"label": "屋",
+				"description": "<b>屋</b><br>Type: place<br>Interviewees using term: 3<br>Total mentions: 9",
+				"x": -0.4987,
+				"y": 0.1652,
+				"cluster": 2,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 12.0000,
+					"Mentions": 9.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 26,
+				"label": "村中",
+				"description": "<b>村中</b><br>Type: place<br>Interviewees using term: 3<br>Total mentions: 8",
+				"x": -0.6816,
+				"y": 0.0688,
+				"cluster": 2,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 17.0000,
+					"Mentions": 8.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 27,
+				"label": "村民",
+				"description": "<b>村民</b><br>Type: role<br>Interviewees using term: 3<br>Total mentions: 8",
+				"x": -0.4349,
+				"y": -0.1381,
+				"cluster": 2,
+				"weights": {
+					"Links": 11.0000,
+					"Total link strength": 26.0000,
+					"Mentions": 8.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 28,
+				"label": "大王爺",
+				"description": "<b>大王爺</b><br>Type: ritual<br>Interviewees using term: 3<br>Total mentions: 7",
+				"x": -0.5458,
+				"y": -0.1281,
+				"cluster": 2,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 14.0000,
+					"Mentions": 7.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 29,
+				"label": "丈夫",
+				"description": "<b>丈夫</b><br>Type: family<br>Interviewees using term: 3<br>Total mentions: 6",
+				"x": -0.4630,
+				"y": 0.6938,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 8.0000,
+					"Mentions": 6.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 30,
+				"label": "全村",
+				"description": "<b>全村</b><br>Type: place<br>Interviewees using term: 3<br>Total mentions: 6",
+				"x": -0.8226,
+				"y": 0.0760,
+				"cluster": 1,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 10.0000,
+					"Mentions": 6.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 31,
+				"label": "去拜",
+				"description": "<b>去拜</b><br>Type: action<br>Interviewees using term: 3<br>Total mentions: 6",
+				"x": -0.1060,
+				"y": -0.2847,
+				"cluster": 2,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 17.0000,
+					"Mentions": 6.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 32,
+				"label": "村口",
+				"description": "<b>村口</b><br>Type: place<br>Interviewees using term: 3<br>Total mentions: 6",
+				"x": -0.6407,
+				"y": -0.0796,
+				"cluster": 2,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 16.0000,
+					"Mentions": 6.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 33,
+				"label": "上香",
+				"description": "<b>上香</b><br>Type: ritual<br>Interviewees using term: 3<br>Total mentions: 5",
+				"x": -0.5297,
+				"y": -0.2659,
+				"cluster": 2,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 12.0000,
+					"Mentions": 5.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 34,
+				"label": "兄弟",
+				"description": "<b>兄弟</b><br>Type: family<br>Interviewees using term: 3<br>Total mentions: 5",
+				"x": -0.2654,
+				"y": 0.5458,
+				"cluster": 1,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 10.0000,
+					"Mentions": 5.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 35,
+				"label": "天神",
+				"description": "<b>天神</b><br>Type: ritual<br>Interviewees using term: 3<br>Total mentions: 5",
+				"x": -0.6497,
+				"y": -0.2724,
+				"cluster": 2,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 14.0000,
+					"Mentions": 5.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 36,
+				"label": "沙田",
+				"description": "<b>沙田</b><br>Type: place<br>Interviewees using term: 3<br>Total mentions: 5",
+				"x": 0.6447,
+				"y": 0.4337,
+				"cluster": 1,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 10.0000,
+					"Mentions": 5.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 37,
+				"label": "過時節",
+				"description": "<b>過時節</b><br>Type: custom<br>Interviewees using term: 3<br>Total mentions: 5",
+				"x": -0.0139,
+				"y": -0.3797,
+				"cluster": 2,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 7.0000,
+					"Mentions": 5.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 38,
+				"label": "團年飯",
+				"description": "<b>團年飯</b><br>Type: ritual<br>Interviewees using term: 3<br>Total mentions: 4",
+				"x": 0.1130,
+				"y": -0.3172,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 6.0000,
+					"Mentions": 4.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 39,
+				"label": "地主神位",
+				"description": "<b>地主神位</b><br>Type: ritual<br>Interviewees using term: 3<br>Total mentions: 3",
+				"x": -0.8248,
+				"y": -0.3375,
+				"cluster": 2,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 9.0000,
+					"Mentions": 3.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 40,
+				"label": "年初一",
+				"description": "<b>年初一</b><br>Type: ritual<br>Interviewees using term: 3<br>Total mentions: 3",
+				"x": 0.4201,
+				"y": -0.3206,
+				"cluster": 2,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 5.0000,
+					"Mentions": 3.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 41,
+				"label": "灶君",
+				"description": "<b>灶君</b><br>Type: ritual<br>Interviewees using term: 3<br>Total mentions: 3",
+				"x": -0.8335,
+				"y": -0.1948,
+				"cluster": 2,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 8.0000,
+					"Mentions": 3.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 42,
+				"label": "福記號",
+				"description": "<b>福記號</b><br>Type: place<br>Interviewees using term: 3<br>Total mentions: 3",
+				"x": 0.4140,
+				"y": 0.6482,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 5.0000,
+					"Mentions": 3.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 43,
+				"label": "謀生",
+				"description": "<b>謀生</b><br>Type: institution<br>Interviewees using term: 3<br>Total mentions: 3",
+				"x": 0.0786,
+				"y": 0.8163,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 5.0000,
+					"Mentions": 3.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 3.0000
+				}
+			},
+			{
+				"id": 44,
+				"label": "過繼",
+				"description": "<b>過繼</b><br>Type: institution<br>Interviewees using term: 2<br>Total mentions: 17",
+				"x": -0.3534,
+				"y": 0.4182,
+				"cluster": 1,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 26.0000,
+					"Mentions": 17.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 45,
+				"label": "新抱",
+				"description": "<b>新抱</b><br>Type: family<br>Interviewees using term: 2<br>Total mentions: 14",
+				"x": -0.0388,
+				"y": 0.3216,
+				"cluster": 1,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 22.0000,
+					"Mentions": 14.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 46,
+				"label": "孫女",
+				"description": "<b>孫女</b><br>Type: family<br>Interviewees using term: 2<br>Total mentions: 10",
+				"x": 0.2899,
+				"y": 0.3632,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 15.0000,
+					"Mentions": 10.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 47,
+				"label": "群英堂",
+				"description": "<b>群英堂</b><br>Type: place<br>Interviewees using term: 2<br>Total mentions: 10",
+				"x": -0.7413,
+				"y": 0.2745,
+				"cluster": 1,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 21.0000,
+					"Mentions": 10.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 48,
+				"label": "原居民",
+				"description": "<b>原居民</b><br>Type: role<br>Interviewees using term: 2<br>Total mentions: 8",
+				"x": -0.9321,
+				"y": 0.2630,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 12.0000,
+					"Mentions": 8.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 49,
+				"label": "拜神",
+				"description": "<b>拜神</b><br>Type: ritual<br>Interviewees using term: 2<br>Total mentions: 8",
+				"x": -0.1843,
+				"y": -0.1489,
+				"cluster": 2,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 26.0000,
+					"Mentions": 8.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 50,
+				"label": "父親",
+				"description": "<b>父親</b><br>Type: family<br>Interviewees using term: 2<br>Total mentions: 8",
+				"x": -0.2344,
+				"y": 0.0965,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 12.0000,
+					"Mentions": 8.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 51,
+				"label": "擺酒",
+				"description": "<b>擺酒</b><br>Type: ritual<br>Interviewees using term: 2<br>Total mentions: 7",
+				"x": -0.4118,
+				"y": 0.5083,
+				"cluster": 1,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 13.0000,
+					"Mentions": 7.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 52,
+				"label": "香爐",
+				"description": "<b>香爐</b><br>Type: ritual<br>Interviewees using term: 2<br>Total mentions: 7",
+				"x": -0.2155,
+				"y": -0.4780,
+				"cluster": 2,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 7.0000,
+					"Mentions": 7.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 53,
+				"label": "祖先神位",
+				"description": "<b>祖先神位</b><br>Type: ritual<br>Interviewees using term: 2<br>Total mentions: 6",
+				"x": -0.9225,
+				"y": -0.0613,
+				"cluster": 1,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 8.0000,
+					"Mentions": 6.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 54,
+				"label": "分家",
+				"description": "<b>分家</b><br>Type: institution<br>Interviewees using term: 2<br>Total mentions: 5",
+				"x": -1.0384,
+				"y": 0.0427,
+				"cluster": 1,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 5.0000,
+					"Mentions": 5.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 55,
+				"label": "地主",
+				"description": "<b>地主</b><br>Type: ritual<br>Interviewees using term: 2<br>Total mentions: 5",
+				"x": -0.4129,
+				"y": -0.4325,
+				"cluster": 2,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 7.0000,
+					"Mentions": 5.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 56,
+				"label": "新年",
+				"description": "<b>新年</b><br>Type: ritual<br>Interviewees using term: 2<br>Total mentions: 5",
+				"x": -0.2085,
+				"y": -0.2797,
+				"cluster": 2,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 18.0000,
+					"Mentions": 5.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 57,
+				"label": "村",
+				"description": "<b>村</b><br>Type: role<br>Interviewees using term: 2<br>Total mentions: 5",
+				"x": -0.2573,
+				"y": 0.6892,
+				"cluster": 1,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 7.0000,
+					"Mentions": 5.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 59,
+				"label": "太太",
+				"description": "<b>太太</b><br>Type: family<br>Interviewees using term: 2<br>Total mentions: 4",
+				"x": 0.3287,
+				"y": -0.0346,
+				"cluster": 2,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 6.0000,
+					"Mentions": 4.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 60,
+				"label": "村長",
+				"description": "<b>村長</b><br>Type: role<br>Interviewees using term: 2<br>Total mentions: 4",
+				"x": -1.1163,
+				"y": 0.1847,
+				"cluster": 1,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 6.0000,
+					"Mentions": 4.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 61,
+				"label": "海員",
+				"description": "<b>海員</b><br>Type: role<br>Interviewees using term: 2<br>Total mentions: 4",
+				"x": -0.1155,
+				"y": 0.6059,
+				"cluster": 1,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 10.0000,
+					"Mentions": 4.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 64,
+				"label": "大女兒",
+				"description": "<b>大女兒</b><br>Type: family<br>Interviewees using term: 2<br>Total mentions: 3",
+				"x": 0.8371,
+				"y": 0.4887,
+				"cluster": 2,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 5.0000,
+					"Mentions": 3.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 67,
+				"label": "姓氏",
+				"description": "<b>姓氏</b><br>Type: family<br>Interviewees using term: 2<br>Total mentions: 3",
+				"x": 0.1313,
+				"y": -0.1604,
+				"cluster": 1,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 5.0000,
+					"Mentions": 3.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 69,
+				"label": "田地",
+				"description": "<b>田地</b><br>Type: place<br>Interviewees using term: 2<br>Total mentions: 3",
+				"x": 0.0098,
+				"y": 0.0166,
+				"cluster": 1,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 6.0000,
+					"Mentions": 3.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 70,
+				"label": "細女兒",
+				"description": "<b>細女兒</b><br>Type: family<br>Interviewees using term: 2<br>Total mentions: 3",
+				"x": 1.0500,
+				"y": 0.4590,
+				"cluster": 2,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 5.0000,
+					"Mentions": 3.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 73,
+				"label": "過年",
+				"description": "<b>過年</b><br>Type: custom<br>Interviewees using term: 2<br>Total mentions: 3",
+				"x": 0.3368,
+				"y": -0.2106,
+				"cluster": 1,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 5.0000,
+					"Mentions": 3.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 81,
+				"label": "廚房",
+				"description": "<b>廚房</b><br>Type: place<br>Interviewees using term: 2<br>Total mentions: 2",
+				"x": -0.9926,
+				"y": -0.2129,
+				"cluster": 2,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 6.0000,
+					"Mentions": 2.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 89,
+				"label": "祠堂",
+				"description": "<b>祠堂</b><br>Type: ritual<br>Interviewees using term: 2<br>Total mentions: 2",
+				"x": -0.9842,
+				"y": 0.4357,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 6.0000,
+					"Mentions": 2.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 2.0000
+				}
+			},
+			{
+				"id": 90,
+				"label": "炮",
+				"description": "<b>炮</b><br>Type: ritual<br>Interviewees using term: 1<br>Total mentions: 7",
+				"x": -0.9112,
+				"y": 0.5505,
+				"cluster": 1,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 7.0000,
+					"Mentions": 7.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 1.0000
+				}
+			},
+			{
+				"id": 91,
+				"label": "男孫",
+				"description": "<b>男孫</b><br>Type: family<br>Interviewees using term: 1<br>Total mentions: 6",
+				"x": 0.3365,
+				"y": 0.2821,
+				"cluster": 1,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 10.0000,
+					"Mentions": 6.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 1.0000
+				}
+			},
+			{
+				"id": 92,
+				"label": "遺產",
+				"description": "<b>遺產</b><br>Type: institution<br>Interviewees using term: 1<br>Total mentions: 6",
+				"x": -0.4587,
+				"y": -0.5739,
+				"cluster": 2,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 6.0000,
+					"Mentions": 6.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 1.0000
+				}
+			},
+			{
+				"id": 93,
+				"label": "政府",
+				"description": "<b>政府</b><br>Type: institution<br>Interviewees using term: 1<br>Total mentions: 5",
+				"x": -1.1259,
+				"y": 0.3751,
+				"cluster": 1,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 9.0000,
+					"Mentions": 5.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 1.0000
+				}
+			},
+			{
+				"id": 94,
+				"label": "丁屋",
+				"description": "<b>丁屋</b><br>Type: institution<br>Interviewees using term: 1<br>Total mentions: 4",
+				"x": -1.1911,
+				"y": 0.4722,
+				"cluster": 1,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 8.0000,
+					"Mentions": 4.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 1.0000
+				}
+			},
+			{
+				"id": 97,
+				"label": "家產",
+				"description": "<b>家產</b><br>Type: institution<br>Interviewees using term: 1<br>Total mentions: 4",
+				"x": -0.7796,
+				"y": 0.6502,
+				"cluster": 1,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 6.0000,
+					"Mentions": 4.0000
+				},
+				"scores": {
+					"Node type": null,
+					"Sharedness": 1.0000
+				}
+			}
+		],
+		"links": [
+			{
+				"source_id": 1,
+				"target_id": 8,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 11,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 14,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 7,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 8,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 9,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 10,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 11,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 12,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 13,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 15,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 16,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 17,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 20,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 40,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 64,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 70,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 7,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 8,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 9,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 10,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 11,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 36,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 7,
+				"strength": 9.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 8,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 9,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 10,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 11,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 12,
+				"strength": 12.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 13,
+				"strength": 10.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 14,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 15,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 16,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 17,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 19,
+				"strength": 10.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 21,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 22,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 23,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 24,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 25,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 26,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 28,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 29,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 32,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 33,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 34,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 35,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 36,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 39,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 40,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 44,
+				"strength": 8.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 45,
+				"strength": 13.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 46,
+				"strength": 9.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 49,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 50,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 51,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 56,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 57,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 61,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 67,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 73,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 91,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 7,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 8,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 9,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 10,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 11,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 12,
+				"strength": 9.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 13,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 14,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 15,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 16,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 17,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 19,
+				"strength": 11.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 20,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 21,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 22,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 23,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 24,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 25,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 26,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 27,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 28,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 31,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 32,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 35,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 37,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 38,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 39,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 40,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 47,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 48,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 49,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 52,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 53,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 54,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 55,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 56,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 59,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 69,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 73,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 92,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 7,
+				"strength": 12.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 9,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 10,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 12,
+				"strength": 14.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 13,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 14,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 15,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 16,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 17,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 19,
+				"strength": 11.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 20,
+				"strength": 8.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 21,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 22,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 23,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 24,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 25,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 26,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 27,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 28,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 29,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 30,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 32,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 35,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 39,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 44,
+				"strength": 9.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 47,
+				"strength": 7.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 48,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 50,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 51,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 53,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 54,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 57,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 60,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 61,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 90,
+				"strength": 7.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 93,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 94,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 97,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 8,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 9,
+				"strength": 7.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 10,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 11,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 12,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 13,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 43,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 57,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 59,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 61,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 9,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 11,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 13,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 45,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 91,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 11,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 12,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 20,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 51,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 64,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 13,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 13,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 20,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 24,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 25,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 34,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 42,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 44,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 45,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 50,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 51,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 69,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 17,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 46,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 61,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 73,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 91,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 22,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 29,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 47,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 89,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 23,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 27,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 31,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 40,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 49,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 56,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 38,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 21,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 22,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 23,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 26,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 27,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 28,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 32,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 33,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 35,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 41,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 49,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 81,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 22,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 24,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 97,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 22,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 23,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 35,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 47,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 49,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 55,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 56,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 27,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 32,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 37,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 49,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 45,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 28,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 30,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 30,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 31,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 32,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 49,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 56,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 31,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 49,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 56,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 35,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 39,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 44,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 39,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 46,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 70,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 53,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 81,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 61,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 51,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 60,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 89,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 93,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 94,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 56,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 67,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 93,
+				"target_id": 94,
+				"strength": 2.0000
+			}
+		]
+	}
+}
